@@ -415,8 +415,17 @@ h2 span {
 }
 
 .project-arrow {
-  font-size: 1.2rem;
-  color: #8b9caf;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.project-arrow:hover {
+  transform: translate(3px, -3px);
 }
 
 .profile-photo {
