@@ -181,6 +181,18 @@ h2 span {
   line-height: 1.85;
 }
 
+/* Small profile photo at the top-left of the hero section */
+.hero-photo {
+  display: block;
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  margin: 0 0 24px;
+}
+
+
 .hero-actions {
   display: flex;
   align-items: center;
