@@ -232,14 +232,14 @@ h2 span {
 }
 
 .monogram {
-  width: 112px;
-  height: 112px;
+  width: 72px;
+  height: 72px;
   display: block;
   border: 1px solid #dce3eb;
   border-radius: 50%;
   overflow: hidden;
-  margin-bottom: 30px;
-  flex: 0 0 112px;
+  margin-bottom: 24px;
+  flex: 0 0 72px;
 }
 
 /* Keep the portrait exactly inside the existing AK circle. */
